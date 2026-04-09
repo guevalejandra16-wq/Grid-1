@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #eef2f7;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "aside main"
+    "footer footer";
+  grid-template-columns: 250px 1fr;
+  gap: 15px;
+  padding: 15px;
+}
+
+header {
+  grid-area: header;
+  background: #4a69bd;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+header input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+aside {
+  grid-area: aside;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  margin: 8px 0;
+}
+
+main {
+  grid-area: main;
+}
+
+.cursos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+article {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+article button {
+  background: #4a69bd;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 10px;
+}
